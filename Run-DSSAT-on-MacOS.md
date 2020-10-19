@@ -27,6 +27,13 @@ Install CMake:
 * brew install cmake
 * self-compile or download precompiled .dmg package
 * start and locate GitHub folder as source: Documents --> GitHub --> dssat-csm-os
-* create and select "build" folder within essay-csm-os directory as build directory
+* create and select "build" folder within dssat-csm-os directory as build directory
+* make sure that following entries are there:
+** CMAKE_Fortran_Compiler = /usr/local/bin/gfortran-8
+** CMAKE_Fortran_Compiler_AR = /usr/local/bin/gcc-ar-8
+** CMAKE_Fortran_Compiler_RANLIB = /usr/local/bin/gcc-ranlib-8
+
+
+Alternative Intel Fortran Compiler for MacOS/Windows?Linux: https://software.intel.com/content/www/us/en/develop/tools/parallel-studio-xe/choose-download/student-mac.html
 
 
